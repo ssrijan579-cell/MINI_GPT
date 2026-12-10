@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+myenv/
+env/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Environment variables and secrets
+.env
+.env.*
+!.env.example
+
+# Model files
+*.h5
+*.keras
+*.pt
+*.pth
+*.pkl
+*.joblib
+
+# Mac files
+.DS_Store
+
+# IDE
+.vscode/
